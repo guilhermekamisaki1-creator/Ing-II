@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inglês 2.2 — Aula Completa | Verb Tenses, Modals, Connectors, Vocabulary & Reading</title>
+<style>
+:root{
+  --bg:#0f1220;
+  --bg-soft:#161a2e;
+  --card:#1b2138;
+  --card-2:#212949;
+  --ink:#e8ecf8;
+  --ink-soft:#aab2d5;
+  --muted:#7e88b3;
+  --brand:#6c8cff;
+  --brand-2:#9a7bff;
+  --accent:#22d3a6;
+  --warn:#ffb454;
+  --danger:#ff6b81;
+  --line:#2a3258;
+  --shadow:0 14px 40px rgba(0,0,0,.45);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji",sans-serif;
+  background:radial-gradient(1200px 700px at 80% -10%,rgba(108,140,255,.18),transparent 60%),radial-gradient(900px 600px at -10% 10%,rgba(154,123,255,.14),transparent 55%),var(--bg);
+  color:var(--ink);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--brand)}
+.container{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* HERO */
+header.hero{
+  padding:64px 20px 40px;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+.kicker{
+  display:inline-block;
+  font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;
+  border:1px solid var(--line);border-radius:999px;
+  padding:7px 16px;margin-bottom:20px;background:rgba(108,140,255,.08);
+}
+.hero h1{
+  font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:.2em 0;
+  background:linear-gradient(90deg,#fff,#bcc6ff 60%,#9a7bff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800;
+}
+.hero p.sub{font-size:1.12rem;color:var(--ink-soft);max-width:720px;margin:14px auto 0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:8px 16px;font-size:.92rem;color:var(--ink-soft);font-weight:600;
+}
+
+/* NAV */
+nav.toc{
+  position:sticky;top:0;z-index:50;
+  background:rgba(15,18,32,.82);backdrop-filter:blur(12px);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  margin-top:30px;
+}
+nav.toc .inner{display:flex;gap:6px;overflow-x:auto;padding:12px 20px;max-width:1080px;margin:0 auto}
+nav.toc a{
+  white-space:nowrap;color:var(--ink-soft);text-decoration:none;font-weight:600;font-size:.92rem;
+  padding:8px 14px;border-radius:10px;transition:.2s;
+}
+nav.toc a:hover{background:var(--card);color:#fff}
+
+/* SECTIONS */
+section{padding:54px 0 10px}
+.section-head{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+.section-head .num{
+  flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;
+  font-weight:800;font-size:1.25rem;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 8px 24px rgba(108,140,255,.35);
+}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.1rem);margin:0;font-weight:800;letter-spacing:-.01em}
+.lead{color:var(--ink-soft);font-size:1.05rem;margin:6px 0 26px}
+h3{font-size:1.28rem;margin:34px 0 12px;color:#fff;font-weight:700}
+h4{font-size:1.06rem;margin:22px 0 8px;color:#dfe5ff}
+p{margin:12px 0}
+.muted{color:var(--muted)}
+
+/* CARDS */
+.card{
+  background:linear-gradient(180deg,var(--card),var(--bg-soft));
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;margin:18px 0;box-shadow:var(--shadow);
+}
+.grid{display:grid;gap:16px}
+.grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:760px){.grid.cols-2,.grid.cols-3{grid-template-columns:1fr}}
+
+/* CALLOUTS */
+.callout{border-radius:14px;padding:16px 18px 16px 20px;margin:18px 0;border:1px solid var(--line);position:relative}
+.callout .tag{font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;display:block;margin-bottom:6px}
+.callout.tip{background:rgba(34,211,166,.08);border-color:rgba(34,211,166,.35)}
+.callout.tip .tag{color:var(--accent)}
+.callout.warn{background:rgba(255,180,84,.08);border-color:rgba(255,180,84,.35)}
+.callout.warn .tag{color:var(--warn)}
+.callout.trap{background:rgba(255,107,129,.08);border-color:rgba(255,107,129,.35)}
+.callout.trap .tag{color:var(--danger)}
+.callout.exam{background:rgba(108,140,255,.10);border-color:rgba(108,140,255,.4)}
+.callout.exam .tag{color:var(--brand)}
+.callout.add{background:rgba(154,123,255,.08);border-color:rgba(154,123,255,.35)}
+.callout.add .tag{color:var(--brand-2)}
+
+/* TABLES */
+.table-wrap{overflow-x:auto;border-radius:14px;border:1px solid var(--line);margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem;min-width:520px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--card-2);color:#fff;font-weight:700;position:sticky;top:0}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+tbody tr:hover{background:rgba(108,140,255,.07)}
+td code,th code{color:#d9e0ff}
+.en{color:#bcd0ff;font-weight:600}
+.pt{color:var(--ink-soft)}
+
+/* CODE / EXAMPLES */
+code{background:rgba(255,255,255,.07);padding:2px 7px;border-radius:6px;font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;font-size:.9em;color:#e6ecff}
+.ex{background:#11152a;border-left:3px solid var(--brand);border-radius:8px;padding:12px 16px;margin:12px 0;font-size:.98rem}
+.ex b{color:#fff}
+.ex .gloss{display:block;color:var(--muted);font-size:.9rem;margin-top:3px;font-style:italic}
+
+/* FORMULA */
+.formula{
+  text-align:center;font-size:1.15rem;font-weight:700;color:#fff;
+  background:linear-gradient(135deg,rgba(108,140,255,.16),rgba(154,123,255,.16));
+  border:1px solid var(--line);border-radius:14px;padding:18px;margin:18px 0;letter-spacing:.01em;
+}
+.formula .op{color:var(--accent);margin:0 8px}
+
+/* SCHEMA / TIMELINE */
+.timeline{background:#11152a;border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0;font-family:"SFMono-Regular",Consolas,monospace;font-size:.92rem;color:var(--ink-soft);overflow-x:auto;white-space:pre;line-height:1.6}
+
+/* VIDEO BUTTONS */
+.videos{margin:22px 0}
+.video-btn{
+  display:flex;align-items:center;gap:16px;text-decoration:none;
+  background:linear-gradient(180deg,var(--card-2),var(--card));
+  border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:12px 0;
+  transition:.2s;color:var(--ink);
+}
+.video-btn:hover{transform:translateY(-2px);border-color:var(--brand);box-shadow:0 10px 28px rgba(108,140,255,.25)}
+.video-btn .play{
+  flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#ff4d4d,#ff2d55);color:#fff;font-size:1.1rem;
+}
+.video-btn .vmeta{display:flex;flex-direction:column}
+.video-btn .vmeta .vt{font-weight:700;color:#fff;line-height:1.3}
+.video-btn .vmeta .vc{font-size:.85rem;color:var(--muted)}
+.video-btn .ext{margin-left:auto;color:var(--muted);font-size:.85rem;white-space:nowrap}
+
+ul.clean{list-style:none;padding-left:0;margin:12px 0}
+ul.clean li{padding:7px 0 7px 28px;position:relative;border-bottom:1px dashed var(--line)}
+ul.clean li:last-child{border-bottom:none}
+ul.clean li::before{content:"▸";position:absolute;left:6px;color:var(--brand);font-weight:800}
+
+footer{margin-top:60px;border-top:1px solid var(--line);padding:34px 20px 60px;text-align:center;color:var(--muted);font-size:.9rem}
+.badge{display:inline-block;background:rgba(34,211,166,.12);color:var(--accent);border:1px solid rgba(34,211,166,.3);border-radius:8px;padding:2px 10px;font-size:.78rem;font-weight:700;margin-left:6px}
+.divider{height:1px;background:var(--line);margin:30px 0;border:none}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container">
+    <span class="kicker">Inglês • Unidade 2.2 • 2º ano EM — Preparação Vestibular</span>
+    <h1>Inglês 2.2 — Aula Completa</h1>
+    <p class="sub">Verb Tenses (com foco no Past Perfect Continuous), Modal Verbs & Modal Perfect, Connectors, Vocabulary da Unidade 4 e Reading Comprehension — explicado do zero ao avançado, com pegadinhas, esquemas e vídeos verificados.</p>
+    <div class="chips">
+      <span class="chip">⏱ Verb Tenses</span>
+      <span class="chip">🔑 Modal Verbs & Perfect</span>
+      <span class="chip">🔗 Connectors</span>
+      <span class="chip">📖 Vocabulary — Unit 4</span>
+      <span class="chip">🧠 Reading Comprehension</span>
+    </div>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="inner">
+    <a href="#overview">Visão Geral</a>
+    <a href="#tenses">1 · Verb Tenses</a>
+    <a href="#ppc">2 · Past Perfect Continuous</a>
+    <a href="#modals">3 · Modal Verbs</a>
+    <a href="#modalperfect">4 · Modal Perfect</a>
+    <a href="#connectors">5 · Connectors</a>
+    <a href="#vocab">6 · Vocabulary U4</a>
+    <a href="#reading">7 · Reading</a>
+    <a href="#review">Revisão Final</a>
+  </div>
+</nav>
+
+<main class="container">
+
+<!-- VISÃO GERAL -->
+<section id="overview">
+  <div class="section-head"><div class="num">i</div><h2>Visão Geral do Tema</h2></div>
+  <p class="lead">Esta unidade reúne os pilares da gramática inglesa mais cobrados em provas e vestibulares, somados ao vocabulário da Unidade 4 (temática <i>The Hunger Games</i>) e às técnicas de interpretação de texto.</p>
+  <div class="card">
+    <p>Pense nesta aula como quatro engrenagens que trabalham juntas em uma prova de inglês:</p>
+    <div class="timeline">TEMPOS VERBAIS  ──>  organizam QUANDO e COMO a ação acontece
+      MODAIS       ──>  acrescentam ATITUDE (dever, possibilidade, dedução, conselho)
+      CONNECTORS   ──>  costuram as ideias do texto (adição, contraste, causa…)
+      VOCABULARY   ──>  dão o significado das palavras-chave
+            │
+            ▼
+   READING COMPREHENSION = juntar tudo para INTERPRETAR o texto</div>
+    <p class="muted">Domine as três primeiras e a quarta (interpretação) deixa de ser "sorte" e vira técnica.</p>
+  </div>
+</section>
+
+<!-- 1. VERB TENSES -->
+<section id="tenses">
+  <div class="section-head"><div class="num">1</div><h2>Verb Tenses — Os Tempos Verbais</h2></div>
+  <p class="lead">O inglês organiza o tempo em uma grade lógica: <b>3 tempos</b> (Present, Past, Future) × <b>4 aspectos</b> (Simple, Continuous, Perfect, Perfect Continuous) = <b>12 tempos verbais</b>.</p>
+
+  <div class="callout tip">
+    <span class="tag">Conceito-chave antes de tudo</span>
+    <b>Tempo</b> (quando) ≠ <b>Aspecto</b> (como a ação é vista). O <i>aspecto</i> diz se a ação é pontual (Simple), em andamento (Continuous), concluída antes de um marco (Perfect) ou em andamento por uma duração até um marco (Perfect Continuous). Entender isso resolve 90% das dúvidas de tempos verbais.
+  </div>
+
+  <h3>A grade dos 12 tempos</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Aspecto</th><th>Present</th><th>Past</th><th>Future</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><b>Simple</b></td>
+          <td><span class="en">work / works</span><br><span class="pt">Rotina, fatos</span></td>
+          <td><span class="en">worked</span><br><span class="pt">Passado pontual e concluído</span></td>
+          <td><span class="en">will work</span><br><span class="pt">Decisão/previsão</span></td>
+        </tr>
+        <tr>
+          <td><b>Continuous</b><br><span class="muted">(Progressive)</span></td>
+          <td><span class="en">am/is/are working</span><br><span class="pt">Agora, temporário</span></td>
+          <td><span class="en">was/were working</span><br><span class="pt">Em andamento no passado</span></td>
+          <td><span class="en">will be working</span><br><span class="pt">Em andamento no futuro</span></td>
+        </tr>
+        <tr>
+          <td><b>Perfect</b></td>
+          <td><span class="en">have/has worked</span><br><span class="pt">Passado ligado ao presente</span></td>
+          <td><span class="en">had worked</span><br><span class="pt">Passado antes do passado</span></td>
+          <td><span class="en">will have worked</span><br><span class="pt">Concluído antes de um marco futuro</span></td>
+        </tr>
+        <tr>
+          <td><b>Perfect Continuous</b></td>
+          <td><span class="en">have/has been working</span><br><span class="pt">Duração até agora</span></td>
+          <td><span class="en">had been working</span><br><span class="pt">Duração até um ponto do passado</span></td>
+          <td><span class="en">will have been working</span><br><span class="pt">Duração até um ponto futuro</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Os tempos um por um (forma · uso · marcadores)</h3>
+
+  <h4>Presente</h4>
+  <div class="grid cols-2">
+    <div class="card">
+      <b>Present Simple</b> — <code>base / base+s</code>
+      <p>Hábitos, rotinas, fatos e verdades universais.</p>
+      <div class="ex"><b>She <u>studies</u> English every day.</b><span class="gloss">Ela estuda inglês todo dia.</span></div>
+      <p class="muted">Marcadores: always, usually, every day, never, often.</p>
+    </div>
+    <div class="card">
+      <b>Present Continuous</b> — <code>am/is/are + V-ing</code>
+      <p>Ação acontecendo agora ou situação temporária.</p>
+      <div class="ex"><b>She <u>is studying</u> right now.</b><span class="gloss">Ela está estudando agora.</span></div>
+      <p class="muted">Marcadores: now, at the moment, today, currently.</p>
+    </div>
+    <div class="card">
+      <b>Present Perfect</b> — <code>have/has + particípio</code>
+      <p>Passado com relevância no presente; tempo ainda não terminado; experiências.</p>
+      <div class="ex"><b>She <u>has studied</u> a lot this week.</b><span class="gloss">Ela estudou bastante esta semana (que ainda não acabou).</span></div>
+      <p class="muted">Marcadores: already, yet, just, ever, never, since, for.</p>
+    </div>
+    <div class="card">
+      <b>Present Perfect Continuous</b> — <code>have/has been + V-ing</code>
+      <p>Enfatiza a <i>duração</i> de uma ação que começou no passado e continua até agora.</p>
+      <div class="ex"><b>She <u>has been studying</u> for three hours.</b><span class="gloss">Ela está estudando há três horas (e ainda está).</span></div>
+      <p class="muted">Marcadores: for, since, lately, recently, all day.</p>
+    </div>
+  </div>
+
+  <h4>Passado</h4>
+  <div class="grid cols-2">
+    <div class="card">
+      <b>Past Simple</b> — <code>V-ed / 2ª coluna</code>
+      <p>Ação concluída em momento específico do passado.</p>
+      <div class="ex"><b>She <u>studied</u> yesterday.</b><span class="gloss">Ela estudou ontem.</span></div>
+      <p class="muted">Marcadores: yesterday, ago, last week, in 2010, when.</p>
+    </div>
+    <div class="card">
+      <b>Past Continuous</b> — <code>was/were + V-ing</code>
+      <p>Ação em andamento no passado, muitas vezes interrompida por outra.</p>
+      <div class="ex"><b>She <u>was studying</u> when I called.</b><span class="gloss">Ela estava estudando quando liguei.</span></div>
+      <p class="muted">Marcadores: while, when, at 8 p.m. yesterday.</p>
+    </div>
+    <div class="card">
+      <b>Past Perfect</b> — <code>had + particípio</code>
+      <p>O "passado do passado": ação concluída <i>antes</i> de outra ação passada.</p>
+      <div class="ex"><b>When I arrived, she <u>had</u> already <u>studied</u>.</b><span class="gloss">Quando cheguei, ela já tinha estudado.</span></div>
+      <p class="muted">Marcadores: before, after, by the time, already, just.</p>
+    </div>
+    <div class="card" style="border-color:var(--brand)">
+      <b>Past Perfect Continuous</b> ⭐ — <code>had been + V-ing</code>
+      <p>Duração de uma ação que vinha acontecendo até um ponto do passado. <a href="#ppc">(seção dedicada abaixo)</a></p>
+      <div class="ex"><b>She <u>had been studying</u> for hours when the lights went out.</b><span class="gloss">Ela vinha estudando há horas quando a luz caiu.</span></div>
+      <p class="muted">Marcadores: for, since, before, all day, how long.</p>
+    </div>
+  </div>
+
+  <h4>Futuro</h4>
+  <div class="grid cols-2">
+    <div class="card">
+      <b>Future Simple</b> — <code>will + base</code> / <code>be going to</code>
+      <p>Previsões, decisões do momento (will) e planos/intenções (going to).</p>
+      <div class="ex"><b>She <u>will study</u> tomorrow.</b><span class="gloss">Ela vai estudar amanhã.</span></div>
+    </div>
+    <div class="card">
+      <b>Future Continuous</b> — <code>will be + V-ing</code>
+      <p>Ação em andamento em um momento futuro.</p>
+      <div class="ex"><b>This time tomorrow she <u>will be studying</u>.</b><span class="gloss">Amanhã a esta hora ela estará estudando.</span></div>
+    </div>
+    <div class="card">
+      <b>Future Perfect</b> — <code>will have + particípio</code>
+      <p>Ação que estará concluída antes de um marco futuro.</p>
+      <div class="ex"><b>By June she <u>will have finished</u> the course.</b><span class="gloss">Até junho ela terá terminado o curso.</span></div>
+    </div>
+    <div class="card">
+      <b>Future Perfect Continuous</b> — <code>will have been + V-ing</code>
+      <p>Duração de uma ação até um ponto do futuro.</p>
+      <div class="ex"><b>By 5 p.m. she <u>will have been studying</u> for six hours.</b><span class="gloss">Às 17h ela terá estado estudando por seis horas.</span></div>
+    </div>
+  </div>
+
+  <div class="callout trap">
+    <span class="tag">Pegadinha clássica</span>
+    <b>Stative verbs</b> (verbos de estado: <i>know, like, love, want, need, believe, understand, have</i> no sentido de "possuir", <i>be</i>) normalmente <u>não</u> aparecem na forma <i>continuous</i>. Escreve-se <code>I know</code>, e nunca <s>I am knowing</s>.
+  </div>
+  <div class="callout exam">
+    <span class="tag">O que mais cai</span>
+    Distinguir <b>Simple Past × Present Perfect</b> (momento definido no passado vs. ligação com o presente) e <b>Past Simple × Past Perfect</b> (qual ação veio primeiro). Os marcadores de tempo (since, for, ago, already, yet, by the time) são a chave para acertar.
+  </div>
+
+  <div class="videos">
+    <h4>🎬 Vídeos para esta seção (verificados)</h4>
+    <a class="video-btn" href="https://www.youtube.com/watch?v=4FsMQdb1xUI" target="_blank" rel="noopener">
+      <span class="play">▶</span>
+      <span class="vmeta"><span class="vt">Past Perfect Continuous em Inglês — Passo a passo completo</span><span class="vc">Gêmeas do Inglês</span></span>
+      <span class="ext">YouTube ↗</span>
+    </a>
+    <a class="video-btn" href="https://www.youtube.com/watch?v=T-W_MEo5s0U" target="_blank" rel="noopener">
+      <span class="play">▶</span>
+      <span class="vmeta"><span class="vt">Past Continuous or Past Perfect Continuous? (+ test)</span><span class="vc">Arnel's Everyday English — em inglês, ótimo para treinar o ouvido</span></span>
+      <span class="ext">YouTube ↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- 2. PAST PERFECT CONTINUOUS -->
+<section id="ppc">
+  <div class="section-head"><div class="num">2</div><h2>Foco: Past Perfect Continuous</h2></div>
+  <p class="lead">O tempo destacado no seu programa. Serve para mostrar <b>quanto tempo</b> uma ação vinha acontecendo <b>antes</b> de outro momento no passado.</p>
+
+  <div class="formula">
+    Sujeito <span class="op">+</span> had been <span class="op">+</span> verbo<span style="color:var(--accent)">-ing</span>
+  </div>
+  <p class="muted" style="text-align:center">A forma é <b>igual para todas as pessoas</b> (I, you, he, she, we, they) — sempre <code>had been</code>.</p>
+
+  <h3>Afirmativa, negativa e interrogativa</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Forma</th><th>Estrutura</th><th>Exemplo</th></tr></thead>
+      <tbody>
+        <tr><td>Afirmativa</td><td>had been + V-ing</td><td><span class="en">They <b>had been waiting</b> for an hour.</span></td></tr>
+        <tr><td>Negativa</td><td>had <b>not</b> (hadn't) been + V-ing</td><td><span class="en">They <b>hadn't been waiting</b> long.</span></td></tr>
+        <tr><td>Interrogativa</td><td><b>Had</b> + sujeito + been + V-ing?</td><td><span class="en"><b>Had</b> they <b>been waiting</b> long?</span></td></tr>
+        <tr><td>Wh- question</td><td>How long + had + suj. + been + V-ing?</td><td><span class="en"><b>How long had</b> they <b>been waiting</b>?</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Os dois usos essenciais</h3>
+  <div class="grid cols-2">
+    <div class="card">
+      <h4>1. Duração antes de um marco passado</h4>
+      <p>Mostra por quanto tempo a ação vinha ocorrendo até outro evento (geralmente no Past Simple).</p>
+      <div class="ex"><b>I <u>had been studying</u> for two hours when the power went out.</b><span class="gloss">Eu vinha estudando há duas horas quando a energia acabou.</span></div>
+    </div>
+    <div class="card">
+      <h4>2. Causa de um resultado no passado</h4>
+      <p>Explica <i>por que</i> algo estava de certo jeito no passado.</p>
+      <div class="ex"><b>Her eyes were red because she <u>had been crying</u>.</b><span class="gloss">Os olhos dela estavam vermelhos porque ela tinha estado chorando.</span></div>
+    </div>
+  </div>
+
+  <h3>Esquema visual (linha do tempo)</h3>
+  <div class="timeline">PASSADO ───────────────────────────────────> PRESENTE
+
+        [had been studying........] (duração)
+                                   │
+                                   ▼
+                          when the power went out  (Past Simple = o marco)
+
+   A ação contínua VEM DE TRÁS e PARA (ou é interrompida) no marco passado.</div>
+
+  <h3>Comparações que decidem a questão</h3>
+  <div class="callout add">
+    <span class="tag">Complemento para melhor compreensão</span>
+    <b>Past Perfect Simple × Past Perfect Continuous</b><br>
+    • <b>Simple</b> (<code>had + particípio</code>) → foca no <i>resultado/conclusão</i>: <i>"When I arrived, they <b>had eaten</b>."</i> (a comida acabou) <br>
+    • <b>Continuous</b> (<code>had been + V-ing</code>) → foca na <i>duração/processo</i>: <i>"When I arrived, they <b>had been eating</b>."</i> (estavam no meio da refeição / comendo havia um tempo)
+  </div>
+  <div class="callout add">
+    <span class="tag">Complemento para melhor compreensão</span>
+    <b>Present Perfect Continuous × Past Perfect Continuous</b><br>
+    • <i>have/has been + V-ing</i> → duração até <b>agora</b>: <i>"I <b>have been waiting</b> for an hour."</i> (ainda espero) <br>
+    • <i>had been + V-ing</i> → duração até <b>um ponto no passado</b>: <i>"I <b>had been waiting</b> for an hour when she arrived."</i>
+  </div>
+
+  <div class="callout trap">
+    <span class="tag">Pegadinhas</span>
+    <ul class="clean" style="margin-top:8px">
+      <li>Verbos de estado não usam esta forma: diga <code>I had known her for years</code>, não <s>I had been knowing</s>.</li>
+      <li>O marco que vem "depois" fica no <b>Past Simple</b> (when/before/by the time + past simple), não em outro perfect.</li>
+      <li>Não confunda com Past Continuous puro (<i>was/were + ing</i>), que não traz a ideia de "duração acumulada antes de um marco".</li>
+    </ul>
+  </div>
+  <div class="callout exam">
+    <span class="tag">O que mais cai</span>
+    Frases com <b>"for / since"</b> + <b>"when / by the time"</b> num mesmo período pedem o Past Perfect Continuous. Ex.: <i>"They <b>had been driving</b> <u>for</u> six hours <u>when</u> they finally stopped."</i>
+  </div>
+</section>
+
+<!-- 3. MODAL VERBS -->
+<section id="modals">
+  <div class="section-head"><div class="num">3</div><h2>Modal Verbs — Verbos Modais</h2></div>
+  <p class="lead">Modais são verbos auxiliares que adicionam <b>atitude</b> à frase: capacidade, permissão, obrigação, possibilidade, conselho e dedução.</p>
+
+  <div class="callout tip">
+    <span class="tag">As 4 regras de ouro dos modais</span>
+    <ul class="clean" style="margin-top:8px">
+      <li>Não recebem <b>-s</b> na 3ª pessoa: <code>She can</code>, nunca <s>she cans</s>.</li>
+      <li>São seguidos do verbo na <b>forma base, sem "to"</b>: <code>She must go</code> (exceções: <i>have to, ought to, be able to</i>).</li>
+      <li>Formam negativa e pergunta <b>sem "do/does"</b>: <code>Can you...?</code> / <code>You can't...</code></li>
+      <li>Não têm infinitivo nem -ing nem passado próprio → usam <b>substitutos</b> (can→be able to; must→have to).</li>
+    </ul>
+  </div>
+
+  <h3>Significados principais</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Modal</th><th>Função</th><th>Exemplo</th></tr></thead>
+      <tbody>
+        <tr><td><b>can</b></td><td>capacidade, permissão (informal), possibilidade</td><td class="en">I <b>can</b> swim. / <b>Can</b> I go?</td></tr>
+        <tr><td><b>could</b></td><td>capacidade no passado, pedido educado, possibilidade</td><td class="en">She <b>could</b> read at age 4. / <b>Could</b> you help me?</td></tr>
+        <tr><td><b>may</b></td><td>permissão formal, possibilidade</td><td class="en">You <b>may</b> leave now. / It <b>may</b> rain.</td></tr>
+        <tr><td><b>might</b></td><td>possibilidade mais fraca</td><td class="en">It <b>might</b> rain later.</td></tr>
+        <tr><td><b>must</b></td><td>obrigação forte (interna), dedução lógica</td><td class="en">You <b>must</b> stop. / He <b>must</b> be tired.</td></tr>
+        <tr><td><b>have to</b></td><td>obrigação externa (regra, lei)</td><td class="en">I <b>have to</b> wear a uniform.</td></tr>
+        <tr><td><b>should / ought to</b></td><td>conselho, recomendação, expectativa</td><td class="en">You <b>should</b> sleep more.</td></tr>
+        <tr><td><b>will / would</b></td><td>vontade, pedidos, futuro, condicional</td><td class="en"><b>Would</b> you like tea?</td></tr>
+        <tr><td><b>shall</b></td><td>ofertas/sugestões (formal/britânico)</td><td class="en"><b>Shall</b> we dance?</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Graus de certeza (dedução)</h3>
+  <div class="timeline">100%  must            →  "He MUST be home."     (tenho certeza que sim)
+ ~50%  may / might / could  →  "He MIGHT be home."   (talvez)
+   0%  can't / couldn't →  "He CAN'T be home."    (impossível)</div>
+
+  <div class="callout trap">
+    <span class="tag">A pegadinha nº 1 dos modais</span>
+    <b>mustn't ≠ don't have to</b><br>
+    • <code>mustn't</code> = <b>proibição</b> ("é proibido"): <i>You <b>mustn't</b> smoke here.</i><br>
+    • <code>don't have to</code> = <b>ausência de obrigação</b> ("não precisa"): <i>You <b>don't have to</b> come.</i> (pode vir se quiser)
+  </div>
+  <div class="callout exam">
+    <span class="tag">O que mais cai</span>
+    <b>can × could × be able to</b> (capacidade no passado/futuro), <b>must × have to</b> (obrigação interna × externa) e o uso de <b>should</b> para conselho. Provas adoram trocar "mustn't" por "don't have to" para confundir.
+  </div>
+
+  <div class="videos">
+    <h4>🎬 Vídeo para esta seção (verificado)</h4>
+    <a class="video-btn" href="https://www.youtube.com/watch?v=X4Td7gAS5GM" target="_blank" rel="noopener">
+      <span class="play">▶</span>
+      <span class="vmeta"><span class="vt">Modal Verbs em Inglês — Aula Completa (Can, Could, May, Might, Should e Must)</span><span class="vc">Adriano Lazzaretti</span></span>
+      <span class="ext">YouTube ↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- 4. MODAL PERFECT -->
+<section id="modalperfect">
+  <div class="section-head"><div class="num">4</div><h2>Modal Perfect — Modais no Passado</h2></div>
+  <p class="lead">Quando queremos <b>especular</b>, <b>deduzir</b> ou <b>criticar/lamentar</b> algo que <u>já aconteceu</u>, usamos o modal seguido de <code>have + particípio</code>.</p>
+
+  <div class="formula">
+    Modal <span class="op">+</span> have <span class="op">+</span> particípio passado
+  </div>
+  <p class="muted" style="text-align:center">Ex.: <code>should have studied</code>, <code>must have left</code>, <code>could have won</code>.</p>
+
+  <h3>Cada estrutura e seu sentido</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Estrutura</th><th>Sentido</th><th>Exemplo</th></tr></thead>
+      <tbody>
+        <tr><td><b>must have + PP</b></td><td>dedução com certeza sobre o passado</td><td class="en">The ground is wet — it <b>must have rained</b>.</td></tr>
+        <tr><td><b>can't / couldn't have + PP</b></td><td>impossibilidade no passado</td><td class="en">She <b>can't have seen</b> me; I was hidden.</td></tr>
+        <tr><td><b>may / might / could have + PP</b></td><td>possibilidade incerta no passado</td><td class="en">They <b>might have missed</b> the bus.</td></tr>
+        <tr><td><b>should have + PP</b></td><td>arrependimento / crítica (algo bom que NÃO foi feito)</td><td class="en">You <b>should have studied</b> more.</td></tr>
+        <tr><td><b>shouldn't have + PP</b></td><td>crítica (algo ruim que FOI feito)</td><td class="en">You <b>shouldn't have lied</b>.</td></tr>
+        <tr><td><b>could have + PP</b></td><td>possibilidade/capacidade não realizada</td><td class="en">I <b>could have helped</b>, but I didn't.</td></tr>
+        <tr><td><b>would have + PP</b></td><td>hipótese (3º condicional)</td><td class="en">I <b>would have come</b> if you had called.</td></tr>
+        <tr><td><b>needn't have + PP</b></td><td>fez algo que não era necessário</td><td class="en">You <b>needn't have cooked</b>; we ate already.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Esquema mental</h3>
+  <div class="timeline">OLHO PARA TRÁS E...
+   ...tenho certeza   →  MUST HAVE  (it must have rained)
+   ...acho impossível →  CAN'T HAVE (she can't have known)
+   ...acho possível   →  MIGHT/COULD/MAY HAVE
+   ...me arrependo    →  SHOULD HAVE / SHOULDN'T HAVE
+   ...imagino o "e se" →  WOULD HAVE (3rd conditional)</div>
+
+  <div class="callout trap">
+    <span class="tag">Erros que derrubam o candidato</span>
+    <ul class="clean" style="margin-top:8px">
+      <li><b>"should of" está ERRADO.</b> O certo é <code>should have</code> / <code>should've</code> (a fala "should've" parece "should of", mas na escrita é sempre <i>have</i>).</li>
+      <li>Não confunda <b>must</b> (dedução no presente: <i>he must be tired</i>) com <b>must have</b> (dedução no passado: <i>he must have been tired</i>).</li>
+      <li>O particípio é a <b>3ª coluna</b> do verbo: go→gone, see→seen, write→written, eat→eaten.</li>
+    </ul>
+  </div>
+  <div class="callout exam">
+    <span class="tag">O que mais cai</span>
+    <b>should have</b> (arrependimento) e <b>must have / can't have</b> (dedução sobre o passado). Questões costumam dar uma situação ("os pratos estão sujos") e pedir a dedução correta ("someone <b>must have eaten</b>").
+  </div>
+
+  <div class="videos">
+    <h4>🎬 Vídeo para esta seção (verificado)</h4>
+    <a class="video-btn" href="https://www.youtube.com/watch?v=mjNJS58zDeE" target="_blank" rel="noopener">
+      <span class="play">▶</span>
+      <span class="vmeta"><span class="vt">Modal Perfects: Could / Should / Would / Must / May / Might have</span><span class="vc">English Speaking 360 — em inglês</span></span>
+      <span class="ext">YouTube ↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- 5. CONNECTORS -->
+<section id="connectors">
+  <div class="section-head"><div class="num">5</div><h2>Connectors — Conectivos / Linking Words</h2></div>
+  <p class="lead">São as palavras que <b>costuram</b> as ideias do texto: somam, contrastam, explicam causa, mostram resultado. São a "cola" da coesão — e radar de pegadinha em interpretação.</p>
+
+  <h3>Mapa dos conectivos por função</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Função</th><th>Conectivos</th><th>Tradução-base</th></tr></thead>
+      <tbody>
+        <tr><td><b>Adição</b></td><td class="en">and, also, too, as well as, moreover, furthermore, in addition, besides</td><td class="pt">e, além disso, também</td></tr>
+        <tr><td><b>Contraste / Oposição</b></td><td class="en">but, however, although, even though, though, despite, in spite of, nevertheless, on the other hand, whereas, yet</td><td class="pt">mas, no entanto, embora, apesar de</td></tr>
+        <tr><td><b>Causa / Razão</b></td><td class="en">because, since, as, due to, because of, owing to</td><td class="pt">porque, já que, devido a</td></tr>
+        <tr><td><b>Resultado / Consequência</b></td><td class="en">so, therefore, thus, as a result, consequently, hence</td><td class="pt">então, portanto, consequentemente</td></tr>
+        <tr><td><b>Propósito / Finalidade</b></td><td class="en">to, in order to, so as to, so that</td><td class="pt">para, a fim de, para que</td></tr>
+        <tr><td><b>Condição</b></td><td class="en">if, unless, as long as, provided that, in case</td><td class="pt">se, a menos que, contanto que</td></tr>
+        <tr><td><b>Tempo / Sequência</b></td><td class="en">first, then, after, before, when, while, meanwhile, as soon as, finally</td><td class="pt">primeiro, depois, enquanto, assim que</td></tr>
+        <tr><td><b>Exemplo</b></td><td class="en">for example, for instance, such as</td><td class="pt">por exemplo, tais como</td></tr>
+        <tr><td><b>Conclusão</b></td><td class="en">in conclusion, to sum up, in short, overall</td><td class="pt">em conclusão, em resumo</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>As distinções que viram pegadinha</h3>
+  <div class="grid cols-2">
+    <div class="callout trap" style="margin:0">
+      <span class="tag">although × despite</span>
+      <b>although / though / even though</b> + <u>frase</u> (sujeito + verbo).<br>
+      <b>despite / in spite of</b> + <u>substantivo ou V-ing</u> (NÃO leva frase completa).
+      <div class="ex" style="margin-top:10px"><b>Although it <u>was</u> raining</b>, we went out.<br><b>Despite the rain</b>, we went out.<span class="gloss">Mesma ideia, estruturas diferentes.</span></div>
+    </div>
+    <div class="callout trap" style="margin:0">
+      <span class="tag">because × because of</span>
+      <b>because</b> + <u>frase</u>.<br>
+      <b>because of</b> + <u>substantivo</u>.
+      <div class="ex" style="margin-top:10px">We stayed home <b>because it <u>was</u> cold</b>.<br>We stayed home <b>because of the cold</b>.</div>
+    </div>
+    <div class="callout trap" style="margin:0">
+      <span class="tag">however × but</span>
+      <b>but</b> liga dentro da mesma frase. <b>however</b> é advérbio: vem com ponto ou ponto-e-vírgula antes e vírgula depois.
+      <div class="ex" style="margin-top:10px">It was hard, <b>but</b> we did it.<br>It was hard. <b>However,</b> we did it.</div>
+    </div>
+    <div class="callout trap" style="margin:0">
+      <span class="tag">so × because</span>
+      <b>because</b> introduz a <u>causa</u>; <b>so</b> introduz o <u>resultado</u>.
+      <div class="ex" style="margin-top:10px">I was tired, <b>so</b> I slept. (resultado)<br>I slept <b>because</b> I was tired. (causa)</div>
+    </div>
+  </div>
+
+  <div class="callout exam">
+    <span class="tag">O que mais cai</span>
+    Em interpretação, identificar a <b>função</b> do conectivo revela a lógica do texto. Se a alternativa troca um conectivo de <i>contraste</i> (however) por um de <i>adição</i> (moreover), o sentido inteiro muda — e é exatamente aí que a banca tenta te pegar.
+  </div>
+
+  <div class="videos">
+    <h4>🎬 Vídeo para esta seção (verificado)</h4>
+    <a class="video-btn" href="https://www.youtube.com/watch?v=c2NrAb2q4JY" target="_blank" rel="noopener">
+      <span class="play">▶</span>
+      <span class="vmeta"><span class="vt">Inglês | Connectors</span><span class="vc">Aulalivre — Enem e Vestibulares</span></span>
+      <span class="ext">YouTube ↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- 6. VOCABULARY -->
+<section id="vocab">
+  <div class="section-head"><div class="num">6</div><h2>Vocabulary — Unidade 4 <span class="badge">The Hunger Games</span></h2></div>
+  <p class="lead">As 24 palavras do seu material (págs. 126/128, 40 e 42), organizadas com tradução, exemplo e notas. Mantive exatamente as traduções do seu caderno e acrescentei observações onde a forma/sentido merece atenção.</p>
+
+  <h3>Páginas 126 & 128</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Inglês</th><th>Tradução</th><th>Exemplo</th></tr></thead>
+      <tbody>
+        <tr><td class="en">Thoughtfulness</td><td class="pt">consideração</td><td class="en">Her <b>thoughtfulness</b> touched everyone.</td></tr>
+        <tr><td class="en">Hardships</td><td class="pt">dificuldades</td><td class="en">They faced many <b>hardships</b> in the arena.</td></tr>
+        <tr><td class="en">Katniss</td><td class="pt">flor (planta)</td><td class="en"><b>Katniss</b> survived the Games.</td></tr>
+        <tr><td class="en">To lug</td><td class="pt">carregar (algo pesado)</td><td class="en">She had to <b>lug</b> the heavy bag uphill.</td></tr>
+        <tr><td class="en">Cope with</td><td class="pt">lidar com</td><td class="en">He learned to <b>cope with</b> the pressure.</td></tr>
+        <tr><td class="en">Harvest</td><td class="pt">colher / colheita</td><td class="en">It was time to <b>harvest</b> the crops.</td></tr>
+        <tr><td class="en">Burlap sack</td><td class="pt">saco de aniagem (juta)</td><td class="en">The grain was stored in a <b>burlap sack</b>.</td></tr>
+        <tr><td class="en">Snare</td><td class="pt">armadilha / prender</td><td class="en">He set a <b>snare</b> to catch rabbits.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout add">
+    <span class="tag">Complemento para melhor compreensão</span>
+    <b>Katniss</b> é o nome da protagonista de <i>The Hunger Games</i> — e também uma planta aquática comestível real (a "sagittaria"), o que explica a tradução "flor/planta" do seu caderno. <b>To lug</b> carrega a ideia de "arrastar com esforço", não apenas "carregar".
+  </div>
+
+  <h3>Página 40</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Inglês</th><th>Tradução</th><th>Exemplo</th></tr></thead>
+      <tbody>
+        <tr><td class="en">Fierce-hearted</td><td class="pt">coração feroz / destemido</td><td class="en">A <b>fierce-hearted</b> warrior never gives up.</td></tr>
+        <tr><td class="en">Spring free</td><td class="pt">libertar(-se) de repente</td><td class="en">The trap let the animal <b>spring free</b>.</td></tr>
+        <tr><td class="en">Mesmerizing</td><td class="pt">fascinante / hipnotizante</td><td class="en">The dance was absolutely <b>mesmerizing</b>.</td></tr>
+        <tr><td class="en">Sleek</td><td class="pt">elegante / liso e lustroso</td><td class="en">The cat had a <b>sleek</b> black coat.</td></tr>
+        <tr><td class="en">Dispense</td><td class="pt">distribuir / dispensar</td><td class="en">The machine <b>dispenses</b> water for free.</td></tr>
+        <tr><td class="en">Stand-in mother</td><td class="pt">madrasta / mãe substituta</td><td class="en">Her aunt was a <b>stand-in mother</b> to her.</td></tr>
+        <tr><td class="en">Beekeeper</td><td class="pt">apicultor</td><td class="en">The <b>beekeeper</b> collected fresh honey.</td></tr>
+        <tr><td class="en">Head start</td><td class="pt">vantagem (inicial)</td><td class="en">Studying early gave her a <b>head start</b>.</td></tr>
+        <tr><td class="en">Fold around</td><td class="pt">envolver / dobrar ao redor</td><td class="en">She <b>folded</b> the blanket <b>around</b> the baby.</td></tr>
+        <tr><td class="en">Unwind</td><td class="pt">"soltar", relaxar / desenrolar</td><td class="en">After the exam, he just wanted to <b>unwind</b>.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout add">
+    <span class="tag">Complemento para melhor compreensão</span>
+    <b>Stand-in</b> = "substituto/dublê"; <i>stand-in mother</i> é quem faz o papel de mãe (não necessariamente a "stepmother", que é o termo técnico para madrasta). <b>Fierce-hearted</b> é a grafia correta (no caderno aparece "fierce-harted").
+  </div>
+
+  <h3>Página 42</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Inglês</th><th>Tradução</th><th>Exemplo</th></tr></thead>
+      <tbody>
+        <tr><td class="en">Crypt / Cryptic</td><td class="pt">enigmático</td><td class="en">He left a <b>cryptic</b> message no one understood.</td></tr>
+        <tr><td class="en">Mind-boggling</td><td class="pt">estonteante / impressionante</td><td class="en">The size of the universe is <b>mind-boggling</b>.</td></tr>
+        <tr><td class="en">Compelled</td><td class="pt">compelido / obrigado / envolvido</td><td class="en">She felt <b>compelled</b> to tell the truth.</td></tr>
+        <tr><td class="en">Bound to</td><td class="pt">fadado a / destinado a</td><td class="en">With that talent, he is <b>bound to</b> succeed.</td></tr>
+        <tr><td class="en">Enthralled</td><td class="pt">cativado / fascinado</td><td class="en">The audience was <b>enthralled</b> by the story.</td></tr>
+        <tr><td class="en">Thoroughly</td><td class="pt">totalmente / minuciosamente</td><td class="en">She <b>thoroughly</b> enjoyed the trip.</td></tr>
+        <tr><td class="en">Plot</td><td class="pt">enredo / trama</td><td class="en">The movie has a surprising <b>plot</b>.</td></tr>
+        <tr><td class="en">Twist</td><td class="pt">reviravolta</td><td class="en">The ending had an unexpected <b>twist</b>.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout add">
+    <span class="tag">Complemento para melhor compreensão</span>
+    Atenção à forma: <b>crypt</b> (substantivo) = "cripta"; o sentido <i>enigmático</i> do seu caderno corresponde ao adjetivo <b>cryptic</b>. Da mesma forma, a grafia correta é <b>mind-boggling</b> (no caderno consta "mind bogging"). <b>Plot</b> e <b>twist</b> são par perfeito em prova de literatura/cinema: enredo e reviravolta.
+  </div>
+
+  <div class="callout exam">
+    <span class="tag">Como esse vocabulário cai</span>
+    Em <i>reading comprehension</i>, essas palavras aparecem dentro de um texto e a questão pede o significado <b>pelo contexto</b> (vocabulary in context) ou um sinônimo. Decore não só a tradução, mas o tipo de palavra (substantivo, verbo, adjetivo) e uma frase-exemplo.
+  </div>
+</section>
+
+<!-- 7. READING COMPREHENSION -->
+<section id="reading">
+  <div class="section-head"><div class="num">7</div><h2>Reading Comprehension — Interpretação de Texto</h2></div>
+  <p class="lead">Aqui tudo se junta: tempos verbais, modais, conectivos e vocabulário viram ferramentas para entender o texto sem precisar traduzir palavra por palavra.</p>
+
+  <h3>Estratégia em 5 passos</h3>
+  <div class="card">
+    <ul class="clean">
+      <li><b>1. Leia a pergunta primeiro.</b> Saber o que procurar evita ler o texto inteiro às cegas.</li>
+      <li><b>2. Skimming</b> — leitura rápida para captar a <i>ideia geral</i> e o tema (título, primeira e última frase de cada parágrafo).</li>
+      <li><b>3. Scanning</b> — varredura para achar <i>informações específicas</i> (nomes, datas, números, palavras-chave da pergunta).</li>
+      <li><b>4. Use cognatos e contexto</b> para deduzir palavras desconhecidas — não pare em cada palavra nova.</li>
+      <li><b>5. Volte ao texto</b> para confirmar a resposta. A resposta certa sempre tem apoio no texto, nunca na sua opinião.</li>
+    </ul>
+  </div>
+
+  <h3>Tipos de pergunta mais comuns</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Tipo</th><th>O que pede</th><th>Pista</th></tr></thead>
+      <tbody>
+        <tr><td><b>Main idea</b></td><td>ideia central do texto</td><td class="pt">"The text is mainly about…"</td></tr>
+        <tr><td><b>Specific information</b></td><td>detalhe explícito</td><td class="pt">"According to the text…"</td></tr>
+        <tr><td><b>Inference</b></td><td>conclusão implícita</td><td class="pt">"It can be inferred that…"</td></tr>
+        <tr><td><b>Vocabulary in context</b></td><td>significado de uma palavra no texto</td><td class="pt">"The word X means / refers to…"</td></tr>
+        <tr><td><b>Reference</b></td><td>a que se refere um pronome</td><td class="pt">"The word 'it/they' refers to…"</td></tr>
+        <tr><td><b>Author's purpose / tone</b></td><td>intenção ou tom do autor</td><td class="pt">"The author's intention is to…"</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Falsos cognatos (false friends) — armadilha favorita das bancas</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Palavra</th><th>Parece…</th><th>Mas significa</th></tr></thead>
+      <tbody>
+        <tr><td class="en">actually</td><td class="pt">atualmente</td><td>na verdade</td></tr>
+        <tr><td class="en">pretend</td><td class="pt">pretender</td><td>fingir</td></tr>
+        <tr><td class="en">library</td><td class="pt">livraria</td><td>biblioteca</td></tr>
+        <tr><td class="en">parents</td><td class="pt">parentes</td><td>pais</td></tr>
+        <tr><td class="en">push</td><td class="pt">puxar</td><td>empurrar</td></tr>
+        <tr><td class="en">college</td><td class="pt">colégio</td><td>faculdade</td></tr>
+        <tr><td class="en">eventually</td><td class="pt">eventualmente</td><td>por fim, finalmente</td></tr>
+        <tr><td class="en">comprehensive</td><td class="pt">compreensivo</td><td>abrangente, completo</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout tip">
+    <span class="tag">Onde a gramática desta aula ajuda</span>
+    Os <b>tempos verbais</b> dizem <i>quando</i> os fatos ocorrem (passado, presente, sequência). Os <b>modais</b> revelam o <i>tom</i> (certeza, dúvida, conselho, crítica). Os <b>conectivos</b> mostram a <i>lógica</i> (contraste, causa, conclusão). Ler atento a esses três pontos responde quase toda questão de inferência e tom.
+  </div>
+  <div class="callout exam">
+    <span class="tag">O que mais cai</span>
+    Inferência e <i>vocabulary in context</i> são as campeãs no ENEM e nos grandes vestibulares. Quase nunca a resposta é a tradução literal — é o sentido que o texto constrói. Desconfie de alternativas com palavras "copiadas" do texto fora de contexto.
+  </div>
+
+  <div class="videos">
+    <h4>🎬 Vídeos para esta seção (verificados)</h4>
+    <a class="video-btn" href="https://www.youtube.com/watch?v=jBkRAG8L12o" target="_blank" rel="noopener">
+      <span class="play">▶</span>
+      <span class="vmeta"><span class="vt">Inglês no Enem: como interpretar textos</span><span class="vc">English in Brazil — Carina Fragozo</span></span>
+      <span class="ext">YouTube ↗</span>
+    </a>
+    <a class="video-btn" href="https://www.youtube.com/watch?v=0oNeqpLPJjU" target="_blank" rel="noopener">
+      <span class="play">▶</span>
+      <span class="vmeta"><span class="vt">Ganhe tempo na interpretação de texto — Resumo de Inglês para o Enem</span><span class="vc">Curso Enem Gratuito</span></span>
+      <span class="ext">YouTube ↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- REVISÃO FINAL -->
+<section id="review">
+  <div class="section-head"><div class="num">✓</div><h2>Revisão Final dos Conceitos</h2></div>
+  <p class="lead">Releia este bloco na véspera da prova — é o resumo do resumo.</p>
+  <div class="grid cols-2">
+    <div class="card"><h4>⏱ Verb Tenses</h4><p>3 tempos × 4 aspectos = 12 tempos. Os marcadores (since, for, ago, already, by the time) decidem a resposta. Stative verbs não vão para o continuous.</p></div>
+    <div class="card" style="border-color:var(--brand)"><h4>⭐ Past Perfect Continuous</h4><p><code>had been + V-ing</code>: duração de uma ação até um ponto do passado, ou causa de um resultado passado. Marco posterior fica no Past Simple.</p></div>
+    <div class="card"><h4>🔑 Modal Verbs</h4><p>Sem -s, sem "to", sem "do". <b>mustn't</b> (proibição) ≠ <b>don't have to</b> (não precisa). Certeza: must &gt; might/could &gt; can't.</p></div>
+    <div class="card"><h4>🕰 Modal Perfect</h4><p><code>modal + have + particípio</code>. <b>should have</b> = arrependimento; <b>must have</b> = dedução; <b>can't have</b> = impossibilidade. Nunca "should of".</p></div>
+    <div class="card"><h4>🔗 Connectors</h4><p>although + frase / despite + substantivo. because + frase / because of + substantivo. however = advérbio (com pontuação); but = conjunção.</p></div>
+    <div class="card"><h4>📖 Vocabulary U4</h4><p>24 palavras (Hunger Games). Decore tipo de palavra + frase-exemplo, não só a tradução. Atenção a cryptic e mind-boggling.</p></div>
+    <div class="card"><h4>🧠 Reading</h4><p>Skimming + scanning, leia a pergunta antes, cuidado com falsos cognatos. A resposta está sempre apoiada no texto.</p></div>
+    <div class="card"><h4>🎯 Mentalidade</h4><p>Gramática + vocabulário são ferramentas; o objetivo final é <b>interpretar</b>. Treine com questões reais de vestibular.</p></div>
+  </div>
+
+  <div class="callout tip" style="margin-top:24px">
+    <span class="tag">Todos os vídeos desta aula (verificados e públicos)</span>
+    <div class="videos" style="margin-top:10px">
+      <a class="video-btn" href="https://www.youtube.com/watch?v=4FsMQdb1xUI" target="_blank" rel="noopener"><span class="play">▶</span><span class="vmeta"><span class="vt">Past Perfect Continuous — Passo a passo</span><span class="vc">Gêmeas do Inglês</span></span><span class="ext">↗</span></a>
+      <a class="video-btn" href="https://www.youtube.com/watch?v=T-W_MEo5s0U" target="_blank" rel="noopener"><span class="play">▶</span><span class="vmeta"><span class="vt">Past Continuous vs Past Perfect Continuous</span><span class="vc">Arnel's Everyday English</span></span><span class="ext">↗</span></a>
+      <a class="video-btn" href="https://www.youtube.com/watch?v=X4Td7gAS5GM" target="_blank" rel="noopener"><span class="play">▶</span><span class="vmeta"><span class="vt">Modal Verbs — Aula Completa</span><span class="vc">Adriano Lazzaretti</span></span><span class="ext">↗</span></a>
+      <a class="video-btn" href="https://www.youtube.com/watch?v=mjNJS58zDeE" target="_blank" rel="noopener"><span class="play">▶</span><span class="vmeta"><span class="vt">Modal Perfects</span><span class="vc">English Speaking 360</span></span><span class="ext">↗</span></a>
+      <a class="video-btn" href="https://www.youtube.com/watch?v=c2NrAb2q4JY" target="_blank" rel="noopener"><span class="play">▶</span><span class="vmeta"><span class="vt">Connectors</span><span class="vc">Aulalivre — Enem e Vestibulares</span></span><span class="ext">↗</span></a>
+      <a class="video-btn" href="https://www.youtube.com/watch?v=jBkRAG8L12o" target="_blank" rel="noopener"><span class="play">▶</span><span class="vmeta"><span class="vt">Como interpretar textos no Enem</span><span class="vc">English in Brazil — Carina Fragozo</span></span><span class="ext">↗</span></a>
+      <a class="video-btn" href="https://www.youtube.com/watch?v=0oNeqpLPJjU" target="_blank" rel="noopener"><span class="play">▶</span><span class="vmeta"><span class="vt">Ganhe tempo na interpretação de texto</span><span class="vc">Curso Enem Gratuito</span></span><span class="ext">↗</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p><b>Inglês 2.2 — Aula Completa</b> · Material de estudo gerado para revisão de vestibular.</p>
+  <p class="muted">Conteúdo gramatical desenvolvido a partir do programa da unidade · Vocabulário extraído do material enviado (Unidade 4 — <i>The Hunger Games</i>) · Todos os vídeos foram verificados como públicos e acessíveis.</p>
+</footer>
+
+</body>
+</html>
